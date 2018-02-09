@@ -1,8 +1,8 @@
 # Contents
-* [Home][home]
-* [Installation][install]
-* [Usage][usage]
-* [Support][support]
+* [**Home**][home]
+* [**Installation**][install]
+* [**Usage**][usage]
+* [**Support**][support]
 
 [home]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki
 [install]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Installation
