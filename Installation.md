@@ -53,12 +53,9 @@ For using hdf5 without custom dir /blabla:
 For rebuilding cmake without hdf5 
 ./cmk.sh -b
 
-For using multiple cores to compile faster:<br>
-(all these options work)<br>
+For using multiple cores to compile faster:
 ./cmk.sh -j9<br>
-./cmk.sh -cj9 #with clean<br>
-./cmk.sh -hj9 #with hdf5<br>
-./cmk.sh -j9 -h #with hdf<br>
+
 
 For rebuilding only certain sections<br>
 ./cmk.sh -tg #only text client and gui<br>
