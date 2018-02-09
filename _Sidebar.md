@@ -1,4 +1,4 @@
-# My menu
+# Contents
 * [Home][home]
 * [Installation][install]
 * [Usage][usage]
