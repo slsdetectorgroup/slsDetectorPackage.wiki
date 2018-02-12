@@ -5,6 +5,7 @@
   * [**Command Line**][cmdline]
   * [**C++ API**][cpp-api]
   * [**Python API**][python-api]
+* [**FAQ**][faq]]
 * [**Support**][support]
 
 [home]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki
@@ -13,4 +14,5 @@
 [cmdline]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Command-Line
 [cpp-api]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Cpp-API
 [python-api]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Python-API
+[faq]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/FAQ
 [support]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Support
