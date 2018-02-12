@@ -5,7 +5,7 @@
   * [**Command Line**][cmdline]
   * [**C++ API**][cpp-api]
   * [**Python API**][python-api]
-* [**FAQ**][faq]]
+* [**FAQ**][faq]
 * [**Support**][support]
 
 [home]: https://github.com/slsdetectorgroup/slsDetectorPackage/wiki
