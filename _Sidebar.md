@@ -6,5 +6,7 @@
   * [**C++ API**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Cpp-API)
   * [**Python API**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Python-API)
 * [**Detector Specific**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Detector-Specific)
+  * [**Eiger**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Eiger)
+  * [**Gotthard**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Gotthard)
 * [**FAQ**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/FAQ)
 * [**Support**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Support)
