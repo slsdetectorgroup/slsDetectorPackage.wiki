@@ -1,1 +1,1 @@
-More details can be found [here.] [https://github.com/slsdetectorgroup/sls_detector]
+More details can be found [here.](https://github.com/slsdetectorgroup/sls_detector)
