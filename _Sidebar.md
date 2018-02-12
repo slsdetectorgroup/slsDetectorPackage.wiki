@@ -5,6 +5,7 @@
   * [**Command Line**][cmdline]
   * [**C++ API**][cpp-api]
   * [**Python API**][python-api]
+* [**Detector Specific**](https://github.com/slsdetectorgroup/slsDetectorPackage/wiki/Detector-Specific)
 * [**FAQ**][faq]
 * [**Support**][support]
 
