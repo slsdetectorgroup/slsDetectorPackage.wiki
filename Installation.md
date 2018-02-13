@@ -20,6 +20,7 @@ conda config --add channels slsdetectorgroup
 ```
 
 **Install the slsDetecorPackage and the Python API**
+
 By installing the package with the Python API conda also installs the correct version of the slsDetectorPackage (including GUI) and the required dependencies. After installation sls_detector_get, put etc should be available in the path.
 ```
 #Install latest version
