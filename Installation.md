@@ -1,5 +1,6 @@
 ### Binaries
-It is possible to install the slsDetectorPackage including the Python API and all dependencies using conda. First download and install [Miniconda3](https://conda.io/miniconda.html).
+It is possible to install the slsDetectorPackage including the Python API and all dependencies using conda. First download and install [Miniconda3](https://conda.io/miniconda.html). _**Note!**_ Conda might be available trough your packet manager however, it is strongly recommended to install using the installer from [conda.io](https://conda.io/miniconda.html)
+
 
 **Create and activate a conda environment**
 
@@ -8,7 +9,7 @@ If you have other projects depending on for example Qt it might be a good idea t
 conda create -n myenv python=3.6
 source activate myenv
 
-#Create the environment in a specific location (eg. not in your afs home...)
+#FOR AFS USERS: Create the environment in a specific location (eg. not in your afs home...)
 conda create --prefix /tmp/myenv python=3.6
 source activate /tmp/myenv
 ```
