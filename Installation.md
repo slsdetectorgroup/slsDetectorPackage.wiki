@@ -1,5 +1,25 @@
 ### Binaries
-Documentation to obtain the binaries via the conda package is available [here.](https://github.com/slsdetectorgroup/sls_detector_software)
+It is possible to install the slsDetectorPackage including the Python API and all dependencies using conda. First download and install [Miniconda3](https://conda.io/miniconda.html).
+```
+#Add conda channels
+conda config --add channels conda-forge
+conda config --add channels slsdetectorgroup
+
+#Create and activate an environment
+conda create -n myenv python=3.6
+source activate myenv
+
+
+#Install latest version
+conda install sls_detector
+
+#Install specific version
+conda install sls_detector=3.0.1
+
+#Scientific Linux 6 version (GLIBC2.12)
+conda install sls_detector=SL6_3.0.1
+
+```
 
 ### Source code
 One can also obtain the source code from this repository and compile while realizing the setup dependencies as required.
