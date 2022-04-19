@@ -1,6 +1,6 @@
 When compiling the slsDetectorPackage on RH7 (or a similar distribution) with a conda environment activated, and when that environment contains ZeroMQ the linking fails with a bunch of errors like this:
 
-libzmq.so: undefined reference to `VTT for std::__cxx11::basic_stringstream<char, std::char_traits<char>, std::allocator<char> >@GLIBCXX_3.4.21'
+```libzmq.so: undefined reference to `VTT for std::__cxx11::basic_stringstream<char, std::char_traits<char>, std::allocator<char> >@GLIBCXX_3.4.21'```
 
 This comes from the fact that the libzmq.so in conda was compiled against a newer version of the C++ standard library than is available on the system. Available ABI versions can be checked with: 
 
