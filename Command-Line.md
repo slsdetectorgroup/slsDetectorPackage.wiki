@@ -1,1 +1,0 @@
-Command Line documentation can be found [here](http://slsdetectors.web.psi.ch/docs/html/slsDetectorClientDocs/index.html).
