@@ -1,1 +1,0 @@
-Info can be found [here](https://www.psi.ch/detectors/general).
