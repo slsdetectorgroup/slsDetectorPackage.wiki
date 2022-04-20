@@ -1,3 +1,3 @@
-Welcome to the slsDetectorPackage wiki!
+The slsDetectorPackage documentation can be found [here](https://slsdetectorgroup.github.io/devdoc/)
 
-Latest Installation and Firmware requirements can be found [here](https://www.psi.ch/detectors/latest-installation).
+Details on Releases can be found [here](https://www.psi.ch/en/lxn/software-releases)
